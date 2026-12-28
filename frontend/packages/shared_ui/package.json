@@ -1,0 +1,10 @@
+{
+  "name": "@dataextraction/shared-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/api.test.mjs tests/api-same-origin.test.mjs tests/config-logger.test.mjs tests/formatters.test.mjs"
+  },
+  "description": "Shared UI primitives, theme controls, and API utilities consumed by customer-portal and admin-portal."
+}
